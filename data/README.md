@@ -9,7 +9,8 @@ What is in git, and what is not.
 | `items_v2.json` | no | 27,720 generated items, 22 MB |
 | `items_v2_interp.json` | no | 26,064 of those whose options are single tokens, 21 MB |
 
-The two item files are on Hugging Face at HF_URL, or rebuild them from the
+The two item files are on Hugging Face at
+<https://huggingface.co/datasets/Znreza/event-to-preference-inference>, or rebuild them from the
 anchors, which are in git:
 
 ```bash

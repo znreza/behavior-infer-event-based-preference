@@ -241,6 +241,7 @@ results/*.meta.json
 data/annotation/annotator_A.json
 data/annotation/annotator_B.json
 data/annotation/annotator_B_form.csv
+data/annotation/annotator_B_filled.csv
 data/annotation/readable_preview.txt
 
 # Judge response caches. Regenerated on demand; they hold API responses only.

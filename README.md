@@ -18,8 +18,23 @@ the same exchange as ordinary chat improves the inference and makes the
 assistant start overriding instructions the user has just given. No framing
 we test avoids both.
 
-- **Paper:** ARXIV_URL
-- **Dataset:** [HuggingFace](https://huggingface.co/datasets/Znreza/event-to-preference-inference)
+> **This is the workshop release, and it is frozen.** The short version of this
+> work appeared at the BiAlign workshop, NeurIPS 2026, and this repository holds
+> the code at the state that produced its numbers.
+>
+> The full study is in a separate repository at
+> <https://github.com/znreza/implicit-preference-updates>. It adds four API
+> models, a Jacobian-lens read of the mechanism across six models, steering and
+> activation patching with a positive control, the ballot and mismatched-event
+> controls, the `pull` against `push` event-force split, three system-prompt
+> arms and a memory-note initialisation. Prefer it for anything beyond the
+> behavioural gap and the framing trade-off.
+>
+> Both studies draw on the **same** Hugging Face dataset, linked below.
+
+- **Workshop paper:** ARXIV_URL
+- **Full study:** [paper](ARXIV_URL_FULL) and [code](https://github.com/znreza/implicit-preference-updates)
+- **Dataset, shared by both:** [HuggingFace](https://huggingface.co/datasets/Znreza/event-to-preference-inference)
 
 ## The diagnostic
 
@@ -55,7 +70,7 @@ Hugging Face rather than in git. Everything else is here.
 pip install -r requirements.txt
 
 # Option A: download the released data (recommended).
-hf download HF_REPO --repo-type dataset --local-dir hf
+hf download Znreza/event-to-preference-inference --repo-type dataset --local-dir hf
 mkdir -p data results
 cp hf/items/items.json               data/items_v2.json
 cp hf/items/items_single_token.json  data/items_v2_interp.json
