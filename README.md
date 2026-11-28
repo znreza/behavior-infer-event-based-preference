@@ -32,8 +32,8 @@ we test avoids both.
 >
 > Both studies draw on the **same** Hugging Face dataset, linked below.
 
-- **Workshop paper:** ARXIV_URL
-- **Full study:** [paper](ARXIV_URL_FULL) and [code](https://github.com/znreza/implicit-preference-updates)
+- **Workshop paper:** [alphaXiv](https://www.alphaxiv.org/abs/2611.personalized-agents-implicit-preference-updates)
+- **Full study:** [paper](https://www.alphaxiv.org/abs/2611.event-preference-inference-failures) and [code](https://github.com/znreza/implicit-preference-updates)
 - **Dataset, shared by both:** [HuggingFace](https://huggingface.co/datasets/Znreza/event-to-preference-inference)
 
 ## The diagnostic
@@ -200,12 +200,12 @@ Where both readouts apply they agree, and both are reported.
 ## Citation
 
 ```bibtex
-@misc{reza2026userpreference,
+@misc{reza2026implicitworkshop,
   title  = {Why Personalized LLM Agents Fail at Implicit Preference Updates},
   author = {Zarreen Reza},
   year   = {2026},
-  eprint = {ARXIV_ID},
-  archivePrefix = {arXiv}
+  note   = {BiAlign workshop, NeurIPS 2026},
+  howpublished = {\url{https://www.alphaxiv.org/abs/2611.personalized-agents-implicit-preference-updates}}
 }
 ```
 
